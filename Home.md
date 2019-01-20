@@ -15,7 +15,7 @@
      * has easier quest takes you on old world tour
   * Drop corpses
   * Expedient recovery on 1hr cooldown (fyi its bugged it has no cooldown).
-  * Convience items on PoK vendor next to bank (gnome vendor)
+  * Convince items on PoK vendor next to bank (gnome vendor)
      * jboots
      * swirling potion - infinite (gate)
      * ring of dead - infinite (bind)
@@ -23,6 +23,8 @@
   * Mistmoore agro reduced
   * Ice Giant agro reduced
   * Nexus transporters just tell them "port" to port.
+  * Skill UP x 1000
+  * Plane shard on Klen Ironstove
 
 ## <a name="dmg">Damage Mod</a> [Top](#top)
  * Each Empty Group Slot gives a + x1 Damage
