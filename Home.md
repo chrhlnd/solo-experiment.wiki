@@ -68,7 +68,7 @@
  * #iq-depop - will unspawn the targets item quest main target
  * #iq-pop   - will spawn the target if it isn't spawned
 
-
+### Searching
 Searching by default tries to set things to find items around your level. You can override it with extra params on the query command.
 
     #iqq minlevel::1 maxlevel::70
