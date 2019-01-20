@@ -69,5 +69,12 @@
  * #iq-pop   - will spawn the target if it isn't spawned
 
 
+Searching by default tries to set things to find items around your level. You can override it with extra params on the query command.
+
+    #iqq minlevel::1 maxlevel::70
+
+This would search for whatever slot your holding (or everything if you weren't) and not limit the drops by -5 and +5 of your targets level.
+
+
 
 
