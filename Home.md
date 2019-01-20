@@ -15,6 +15,7 @@
      * has easier quest takes you on old world tour
   * Drop corpses
   * Expedient recovery on 1hr cooldown (fyi its bugged it has no cooldown).
+  * Origin set to 10 min.
   * Convince items on PoK vendor next to bank (gnome vendor)
      * jboots
      * swirling potion - infinite (gate)
