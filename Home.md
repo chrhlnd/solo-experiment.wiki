@@ -8,6 +8,7 @@
 
 # <a name="basic">Content</a> [Top](#top)
   * Default EMU content + mods below, changes.
+  * Defiant disabled.
   * Bots enable ( a bit buggy at the moment from NPC pathing fixes, they like to Hide but they still work)
   * Flee set to 5%
   * Flee speed reduced (you're welcome monks)
