@@ -28,6 +28,7 @@
   * Nexus transporters just tell them "port" to port.
   * Skill UP x 1000
   * Plane shard on Klen Ironstove
+  * Pure Water item, changed to be a clicky for Pure Soul on Ken Ironstove
 
 ## <a name="dmg">Damage Mod</a> [Top](#top)
  * Each Empty Group Slot gives a + x1 Damage
