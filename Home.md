@@ -18,8 +18,8 @@
   * Origin set to 10 min.
   * Convince items on PoK vendor next to bank (gnome vendor)
      * jboots
-     * swirling potion - infinite (gate)
-     * ring of dead - infinite (bind)
+     * swirling potion - infinite (gate) (costs 1cp)
+     * ring of dead - infinite (bind) (yeah its shd/nec anyone can click it though)
   * Item Quest System (alpha 1)
   * Mistmoore agro reduced
   * Ice Giant agro reduced
