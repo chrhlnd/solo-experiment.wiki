@@ -4,6 +4,7 @@
 | --- |
 | [Content](#basic)|
 | [Damage](#dmg) |
+| [Wardrobe](#wardrobe) |
 | [ItemQuest](#iq) - alpha |
 
 # <a name="basic">Content</a> [Top](#top)
