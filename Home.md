@@ -36,6 +36,25 @@
  * Each Empty Group Slot gives 1 Divisor on Incoming Damage
    * Reduction = Incoming Damage / (1 + 5)
 
+## <a name="wardrobe">Wardrobe System</a>  [Top](#top)
+     #wdrobe help
+  These commands copy your current armor look and save it. You can have 5 outfits.
+
+    #wdrobe show <name>
+      * Cause this to be your viewable outfit.
+
+    #wdrobe save <name>
+       * Create/Update an outfit.
+
+    #wdrobe remove <name>
+       * Remove a named outfit.
+
+    #wdrobe list
+       * List all saved outfits.
+
+    #wdrobe hide
+       *  Clear current outfit display.
+
 ## <a name="iq">Item Quest</a> [Top](#top)
 
 ## Sales Pitch
