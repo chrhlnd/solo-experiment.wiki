@@ -30,6 +30,7 @@
   * Skill UP x 1000
   * Plane shard on Klen Ironstove
   * Pure Water item, changed to be a clicky for Pure Soul on Ken Ironstove
+  * Nerf giant hits to 10% hps (death touch).
 
 ## <a name="dmg">Damage Mod</a> [Top](#top)
  * Each Empty Group Slot gives a + x1 Damage
