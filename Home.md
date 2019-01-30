@@ -11,7 +11,7 @@
   * Default EMU content + mods below, changes.
   * Mucking with spell duration timers, buff should only decrement in combat, but display is screwy.
   * Defiant disabled.
-  * Bots enable ( a bit buggy at the moment from NPC pathing fixes, they like to Hide but they still work)
+  * Bots enable
   * Flee set to 5%
   * Flee speed reduced (you're welcome monks)
   * 1.0 Legendary on Klen Ironstove (pok vendor)
