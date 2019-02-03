@@ -1,7 +1,7 @@
 # Solo Experiment +
-
 | <a name="top">Section</a> |
 | --- |
+| [spells_us.txt](spells_us.txt) |
 | [Content](#basic)|
 | [Damage](#dmg) |
 | [Wardrobe](#wardrobe) |
