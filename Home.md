@@ -1,7 +1,7 @@
 # Solo Experiment +
 | <a name="top">Section</a> |
 | --- |
-| [spells_us.txt](https://github.com/chrhlnd/solo-experiment/blob/master/spells_us.txt?raw=true) |
+| [spells_us.txt](https://github.com/chrhlnd/solo-experiment/blob/master/spells_us.txt?raw=true) right-click save as |
 | [Content](#basic)|
 | [Damage](#dmg) |
 | [Wardrobe](#wardrobe) |
